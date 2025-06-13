@@ -1,4 +1,4 @@
-# 📘 Overview: Logfire Quickstart Logging
+
 Welcome to the Logfire Quickstart Logging repository. This project provides a minimal, ready-to-run example for developers looking to explore [Logfire](https://logfire.dev/) — a powerful logging framework purpose-built for modern LLM and AI agent applications.
 
 Whether you're debugging local scripts or tracking agent behaviors in production, Logfire makes it easy to send structured, searchable logs with minimal setup.
